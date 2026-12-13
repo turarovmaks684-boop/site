@@ -1,0 +1,39 @@
+<section id="feedback">
+  <h2>Обратная связь</h2>
+  <p>Оставьте заявку или отзыв, и мы свяжемся с вами в ближайшее время:</p>
+
+  <form action="#" method="post">
+    <p>
+      <label for="user-name">Ваше имя:</label><br>
+      <input type="text" id="user-name" name="user_name" placeholder="Иван Иванов" required>
+    </p>
+
+    <p>
+      <label for="user-email">Электронная почта:</label><br>
+      <input type="email" id="user-email" name="user_email" placeholder="example@mail.ru" required>
+    </p>
+
+    <p>
+      <label for="topic">Тема обращения:</label><br>
+      <select id="topic" name="topic">
+        <option value="order">Заказ сайта</option>
+        <option value="consult">Консультация</option>
+        <option value="review">Оставить отзыв</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="message">Сообщение:</label><br>
+      <textarea id="message" name="message" rows="4" cols="40" placeholder="Напишите ваш вопрос или отзыв..." required></textarea>
+    </p>
+
+    <p>
+      <label>
+        <input type="checkbox" name="agree" required>
+        Я согласен на обработку персональных данных
+      </label>
+    </p>
+
+    <button type="submit">Отправить</button>
+  </form>
+</section>
